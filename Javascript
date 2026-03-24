@@ -1,0 +1,101 @@
+export default function Home() {
+  return (
+    <main style={{
+      background: "#0B0B0C",
+      color: "#F5F5F5",
+      minHeight: "100vh",
+      fontFamily: "sans-serif"
+    }}>
+
+      {/* HERO */}
+      <section style={{
+        height: "100vh",
+        display: "flex",
+        flexDirection: "column",
+        justifyContent: "center",
+        alignItems: "center",
+        textAlign: "center"
+      }}>
+        <h1 style={{ fontSize: "3rem", fontWeight: "bold" }}>
+          CUSTINGTONSHOP
+        </h1>
+        <p style={{ marginTop: "10px", color: "#aaa" }}>
+          Luxury Hemp. Secured Experience.
+        </p>
+
+        <div style={{ marginTop: "20px" }}>
+          <button style={{
+            padding: "12px 25px",
+
+            background: "#00C878",
+            border: "none",
+            borderRadius: "10px",
+            marginRight: "10px"
+          }}>
+            Shop Now
+          </button>
+
+          <button style={{
+            padding: "12px 25px",
+            border: "1px solid white",
+            background: "transparent",
+            borderRadius: "10px"
+          }}>
+            Explore
+          </button>
+        </div>
+      </section>
+
+      {/* PRODUCTS */}
+      <section style={{ padding: "40px" }}>
+        <h2 style={{ marginBottom: "20px" }}>Featured Products</h2>
+
+        <div style={{
+          display: "grid",
+          gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))",
+          gap: "20px"
+        }}>
+
+          {[1,2,3].map((item) => (
+            <div key={item} style={{
+              background: "#111",
+              padding: "20px",
+              borderRadius: "15px"
+            }}>
+              <div style={{
+                height: "150px",
+                background: "#222",
+                borderRadius: "10px",
+                marginBottom: "10px"
+              }}></div>
+
+              <h3>Premium Hemp Product</h3>
+              <p style={{ color: "#00C878" }}>$39.99</p>
+
+              <button style={{
+                marginTop: "10px",
+                padding: "10px",
+                width: "100%",
+                background: "#6A00FF",
+                border: "none",
+                borderRadius: "8px"
+              }}>
+                Add to Cart
+              </button>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* FOOTER */}
+      <footer style={{
+        textAlign: "center",
+        padding: "20px",
+        color: "#777"
+      }}>
+        © 2026 CustingtonShop. All rights reserved.
+      </footer>
+
+    </main>
+  );
+}
